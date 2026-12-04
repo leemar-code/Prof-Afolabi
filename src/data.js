@@ -14,6 +14,7 @@ export const profile = {
     scholar: 'https://scholar.google.com/citations?user=K4ZVItsAAAAJ&hl=en',
     orcid: 'https://orcid.org/0000-0002-7884-9974',
     linkedin: 'https://www.linkedin.com/in/prof-olugbemiga-samuel-afolabi-56b223434/',
+    researchgate: 'https://www.researchgate.net/profile/Olugbemiga-Afolabi?ev=hdr_xprf',
   },
   education: [
     { degree: 'PhD, Political Science', institution: 'Obafemi Awolowo University', year: '2012' },
